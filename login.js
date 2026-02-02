@@ -1,2 +1,2 @@
-const nama = 'adam'
-const usia = '19'
+let nama = 'adam'
+let usia = '19'
